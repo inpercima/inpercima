@@ -1,6 +1,6 @@
 # 📊 Developer Dashboard
 
-> 🤖 Auto-generated from GitHub API &nbsp;·&nbsp; 🗓️ Last updated: **2026-12-31**
+> 🤖 Auto-generated from GitHub API &nbsp;·&nbsp; 🗓️ Last updated: **2027-01-01**
 >
 > 🔗 [View Full Dashboard](https://inpercima.github.io/inpercima)
 
@@ -8,7 +8,7 @@
 
 | 🗂️ Repositories | ⭐ Total Stars | 💚 Avg. Health Score |
 | :-: | :-: | :-: |
-| **23** | **22** | **82 / 100** |
+| **23** | **22** | **77 / 100** |
 
 ## 🏷️ Primary Languages
 
@@ -34,10 +34,10 @@
 
 | Repository | Language | Stars | Health |
 | ---------- | -------- | :---: | :----: |
-| [inpercima](https://github.com/inpercima/inpercima) | JavaScript | ⭐ 0 | 🟢 100 |
-| [mdrza-ranking](https://github.com/inpercima/mdrza-ranking) | TypeScript | ⭐ 0 | 🟢 100 |
-| [mittagstisch](https://github.com/inpercima/mittagstisch) | Java | ⭐ 4 | 🟢 96 |
-| [publicmedia](https://github.com/inpercima/publicmedia) | TypeScript | ⭐ 6 | 🟢 95 |
-| [explore-tmdb](https://github.com/inpercima/explore-tmdb) | TypeScript | ⭐ 0 | 🟢 94 |
+| [mdrza-ranking](https://github.com/inpercima/mdrza-ranking) | TypeScript | ⭐ 0 | 🟢 97 |
+| [inpercima](https://github.com/inpercima/inpercima) | JavaScript | ⭐ 0 | 🟢 94 |
+| [publicmedia](https://github.com/inpercima/publicmedia) | TypeScript | ⭐ 6 | 🟢 93 |
+| [mittagstisch](https://github.com/inpercima/mittagstisch) | Java | ⭐ 4 | 🟢 93 |
+| [explore-tmdb](https://github.com/inpercima/explore-tmdb) | TypeScript | ⭐ 0 | 🟢 91 |
 
 > For details on how dashboard values—especially health scores—are calculated, see [README_PROJECT.md](README_PROJECT.md).
